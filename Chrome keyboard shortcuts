@@ -1,8 +1,6 @@
-Bookmarks: Open Manager Cmd + Option + B 
-Bookmarks: Show/hide bar Cmd + Shift + B 
+Bookmarks Manager: Cmd + Option + B 
+Bookmarks hide bar: Cmd + Shift + B 
 
-History: Open page Cmd + Y 
-History: Open Downloads Cmd + Shift + J 
-History: Clear Data Cmd + Shift + Delete
+History Manager: Cmd + Y 
 
 https://developer.chrome.com/docs/devtools/shortcuts
